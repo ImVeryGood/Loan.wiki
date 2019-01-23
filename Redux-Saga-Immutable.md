@@ -106,8 +106,10 @@ reducer.js
         Decrement,
         Increment,
       } from "../action/CAction";
-      import { totalState } from "../state";
-      const setCounter = (state = totalState, action) => {
+      const initState={
+               count:0
+                  }
+      const setCounter = (state = initState, action) => {
         switch (action.type) {
           case Increment:
             return { count: state.count + 1 };
