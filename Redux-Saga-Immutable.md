@@ -15,3 +15,70 @@ Redux:
    结构如下：
 
        ![目录](https://github.com/ImVeryGood/Loan/blob/master/img/mulu.png)
+
+ reducer.js
+
+
+         const defaultState = {
+               ...
+           }
+
+         export default (state = defaultState, action) => {
+         switch (action.type) {
+                 ...
+                 default:
+                   return state;
+          }
+        }
+
+store.js
+
+          import { createStore } from 'redux';
+          import reducer from './reducer';
+
+          const store = createStore(reducer)
+
+          export default store;
+
+3.在入口文件中引入Provider组件，作为顶层App的分发点，在相关的页面组件中使用connect进行组件跟redux的store进行连接
+入口文件：App.js
+
+            import React, { Component } from "react";
+            import { Provider } from "react-redux";
+            import store from "./src/redux/store/ConfigStore";
+
+            type Props = {};
+            export default class App extends Component<Props> {
+              render() {
+                return (
+                  <Provider store={store}>
+                    <App />
+                  </Provider>
+                );
+              }
+            }
+
+           
+4.在页面中使用与store简历连接
+
+          import {connect} from 'react-redux';
+          ...
+          class App extends Component {
+              render() {
+                  ...
+              }
+          }
+          const mapStateToProps = state => {
+            return {
+                     ...
+                  };
+          };
+
+          const mapDispatchToProps = dispatch => ({});
+
+          module.exports = connect(
+            mapStateToProps,
+            mapDispatchToProps
+          )(App);
+
+         
