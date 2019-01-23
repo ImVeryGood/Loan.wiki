@@ -280,3 +280,5 @@ bindActionCreators参数一，要新建indexActions.js
        };
 
 demo地址：[react-redux](https://github.com/ImVeryGood/MReact)
+
+immutable.js
