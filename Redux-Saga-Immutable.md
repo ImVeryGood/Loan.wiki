@@ -13,4 +13,5 @@ Redux:
 
  2. 分别创建 action,reducer,store包，
    结构如下：
-         ![目录结构](https://github.com/ImVeryGood/Loan/blob/master/img/2GKZ%7DQH8I18A~~XA64)%60%60Y2.png)
+
+       ![目录](https://github.com/ImVeryGood/Loan/blob/master/img/mulu.png)
