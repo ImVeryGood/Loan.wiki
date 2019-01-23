@@ -281,4 +281,52 @@ bindActionCreators参数一，要新建indexActions.js
 
 demo地址：[react-redux](https://github.com/ImVeryGood/MReact)
 
-immutable.js
+## immutable.js
+
+   为什么要用immutable.js？
+
+* 在reducer.js中，无法对state直接做修改，只能返回一个新的对象用来更新state，如果是基于原始state的修改，那么只能对他进行深拷贝后进行修改，再进行返回。
+* 通过使用 immutable.js，就可以省略深拷贝这一步，因为任何对于 immutable对象的修改，最终都会返回一个新的immutable对象。
+  
+**使用immutable**
+
+安装：
+ 
+    npm install immutable
+
+在reducer.js中引入 immutable，将原先的state对象转换为immutable类型
+
+reducer.js
+
+         import {
+           Decrement,
+           Increment
+         } from "../action/CAction";
+         import { Map } from "immutable";
+         const iniState = Map({
+           count: 0
+         });
+         const setCounter = (state = iniState, action) => {
+           switch (action.type) {
+             case Increment:
+               return state.set("count",count+1);
+             case Decrement:
+               return state.set("count",count-1);;
+             default:
+               return state;
+           }
+         };
+          export default setCounter;
+
+调用使用的地方
+
+      const mapStateToProps = (state) => {
+      return {
+        count: state.get("count"),
+           }
+        }
+   
+注意：state返回的是一个对象。如果reducer是抽离开来的取值的时候要：
+       state.reducer.get(key)  
+
+更多关于Immutable.js [https://facebook.github.io/immutable-js/](https://facebook.github.io/immutable-js/)
