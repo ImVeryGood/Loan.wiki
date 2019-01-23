@@ -84,4 +84,71 @@ store.js
             mapDispatchToProps
           )(App);
 
-         
+**例子：使用react-redux实现数量的加减**
+
+  action.js
+
+       export const Increment = "increment";
+       export const Decrement = "decrement";
+
+       export const increaseAction = {
+         type: Increment
+       };
+       export const decreaseAction = {
+         type: Decrement
+       };
+
+reducer.js
+
+      import {
+        Decrement,
+        Increment,
+      } from "../action/CAction";
+      import { totalState } from "../state";
+      const setCounter = (state = totalState, action) => {
+        switch (action.type) {
+          case Increment:
+            return { count: state.count + 1 };
+          case Decrement:
+            return { count: state.count - 1 };
+          default:
+            return state;
+        }
+      };
+      export default setCounter;
+
+在写项目的时候，我们基本是一个页面要写一个对应的reducer
+最后这些reducer我们要合并然后在传到store
+     
+combineReducers.js 用于合并reducer
+ 
+       import { combineReducers } from "redux";
+       import setCounter from "./CReducer";
+
+       const appReducer = combineReducers({
+       setCounter: setCounter
+        });
+       export default appReducer;
+
+store.js
+
+      import { createStore } from "redux";
+      import appReducer from "../reducer/AllReducer";
+
+      const store = createStore(appReducer);
+      export default store;
+最后程序入口App.js
+
+      import MCounter from "./src/ui/MCounter";
+      import { Provider } from "react-redux";
+      import store from "./src/redux/store/CStore";
+      type Props = {};
+      export default class App extends Component<Props> {
+        render() {
+          return (
+            <Provider store={store}>
+              <MCounter />
+            </Provider>
+          );
+        }
+      }
