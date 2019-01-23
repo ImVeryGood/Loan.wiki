@@ -235,4 +235,46 @@ store.js
         }
       }
 
+以上是最基本的react-redux实现，mapDispatchToProps 写法还是可以再改进的，
+
+       const mapDispatchToProps = dispatch => ({
+           onIncreaseClick: () => {
+             dispatch(increaseAction);
+           },
+           onDecreaseClick: () => dispatch(decreaseAction)
+         });
+
+还可以写成：对 UI 组件的操作映射成 Action
+
+       const mapDispatchToProps = dispatch => {
+         return {
+             //对 UI 组件的操作映射成 Action
+           actions: bindActionCreators(indexActions, dispatch)
+         };
+       };
+此时Action 写法要有所变化
+
+       const increaseAction= () => {
+         return {
+           type: Increment
+         };
+       };
+       const decreaseAction= () => {
+         return {
+           type: Decrement
+         };
+       };
+
+       export const homeAction = {
+         increaseAction,
+         decreaseAction
+       };
+
+bindActionCreators参数一，要新建indexActions.js
+
+      import { action} from "./action";
+       module.exports = {
+         ...action
+       };
+
 demo地址：[react-redux](https://github.com/ImVeryGood/MReact)
