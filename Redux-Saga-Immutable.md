@@ -85,7 +85,8 @@ store.js
           )(App);
 
 **例子：使用react-redux实现数量的加减**
-
+   
+![加减](https://github.com/ImVeryGood/Loan/blob/master/img/count.png)
   action.js
 
        export const Increment = "increment";
