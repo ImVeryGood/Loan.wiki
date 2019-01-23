@@ -137,6 +137,86 @@ store.js
 
       const store = createStore(appReducer);
       export default store;
+
+加减页面MCounter.js
+
+         import {
+           View,
+           Text,
+           TextInput,
+           Image,
+           Button,
+           StyleSheet,
+           TouchableOpacity,
+           NativeModules
+         } from "react-native";
+         import React from "react";
+         import {
+           decreaseAction,
+           increaseAction,
+         } from "../redux/action/CAction";
+         import { connect } from "react-redux";
+         import MColors from "../source/colors/Colors";
+
+         class MCounter extends React.Component {
+           render() {
+             const { value, onIncreaseClick, onDecreaseClick } = this.props;
+             return (
+               <View>
+                 <Text>点击按钮实现加减</Text>
+                 <View style={styles.container}>
+                   <TouchableOpacity onPress={onIncreaseClick}>
+                     <Text style={styles.add}>增加</Text>
+                   </TouchableOpacity>
+                   <Text style={styles.number}>{value}</Text>
+                   <TouchableOpacity onPress={onDecreaseClick}>
+                     <Text style={styles.reduce}>减少</Text>
+                   </TouchableOpacity>
+                 </View>
+               </View>
+             );
+           }
+         }
+         const styles = StyleSheet.create({
+           title: {
+             color: MColors.authOnGoing,
+             height: 80,
+             textAlign: "center"
+           },
+            container: {
+             flexDirection: "row"
+           },
+           number: {
+             color: MColors.authReject,
+             marginLeft: 10
+           },
+           add: {
+             color: MColors.authNotSubmit
+           },
+           reduce: {
+             marginLeft: 10
+           }
+         });
+
+         const mapStateToProps = state => {
+  
+           return {
+             value: state.setCounter.count
+           };
+         };
+
+         const mapDispatchToProps = dispatch => ({
+           onIncreaseClick: () => {
+             dispatch(increaseAction);
+           },
+           onDecreaseClick: () => dispatch(decreaseAction)
+         });
+
+         module.exports = connect(
+           mapStateToProps,
+           mapDispatchToProps
+         )(MCounter);
+
 最后程序入口App.js
 
       import MCounter from "./src/ui/MCounter";
