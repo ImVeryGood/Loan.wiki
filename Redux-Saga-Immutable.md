@@ -265,7 +265,7 @@ store.js
          };
        };
 
-       export const homeAction = {
+       export const action= {
          increaseAction,
          decreaseAction
        };
