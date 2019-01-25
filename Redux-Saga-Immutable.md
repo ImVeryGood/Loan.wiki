@@ -8,6 +8,7 @@ Redux:
 [redux中文文档](http://cn.redux.js.org/)
    ## 使用React-Redux来传递数据
 **使用步骤：**
+
     1. 安装
 
      `
