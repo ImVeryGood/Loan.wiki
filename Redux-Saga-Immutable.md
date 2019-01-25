@@ -382,6 +382,25 @@ saga可以理解为一个用来处理复杂异步逻辑的模块，并由redux�
          alert(error);
        }
      }`
+
+fetchSnart.js
+
+     export default async function fetchSmart(url, configObj) {
+       const originObj = {
+         headers: {
+           "Content-Type": "application/x-www-form-urlencoded"
+         }
+       };
+       const response = await fetch(url, Object.assign(originObj, configObj))
+         .then(function(response) {
+           return response;
+         })
+         .catch(function(err) {
+           return err;
+         });
+       return response.json();
+     }
+
 其中：
 
        *yield take(GetBannerList_saga);
@@ -399,7 +418,7 @@ call有些类似Javascript中的call函数， 不同的是它可以接受一个�
 
 put就是redux的dispatch，用来触发reducer更新store
 
-**take方法 **
+**take方法**
 
 筛选action
 
@@ -407,3 +426,26 @@ put就是redux的dispatch，用来触发reducer更新store
 
 * dispatch发出的action要保持一致
 * put数据时，type，要和reducer的action type保持一致，
+
+**补充Saga的合并**
+
+在实际开发中对应界面的逻辑一般放在对应的saga.js文件中，在配置store中间件的时候要传入一个combine的saga
+
+1.在单个对应界面的saga.js中最后要导出
+
+    export default function* root(): any {
+    yield all([fork(getMoney), fork(getBanner)]);
+    }
+
+2.写一个总的rootSaga.js 
+
+    import { fork } from "redux-saga/effects";
+    import HomeSaga from "./HomeSaga";
+    import MineSaga from "./MineSaga";
+
+    export default function* rootSaga() {
+      yield fork(HomeSaga);
+      yield fork(MineSaga);
+    }
+
+3.最后把合并的rootSaga在store中配置即可
