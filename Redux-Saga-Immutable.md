@@ -11,10 +11,9 @@ Redux:
 
   1. 安装
 
-       npm install --save react-redux
-
-       同时也需要安装 redux 模块：
-       npm install --save redux
+         npm install --save react-redux
+         同时也需要安装 redux 模块：
+         npm install --save redux
 
  2. 分别创建 action,reducer,store包，
    结构如下：
