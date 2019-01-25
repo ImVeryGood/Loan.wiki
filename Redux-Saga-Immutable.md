@@ -391,6 +391,18 @@ saga可以理解为一个用来处理复杂异步逻辑的模块，并由redux�
          put方法是把所获取的数据put给reducer，参数type要和reducer的 
          action type保持一致
 
+**call方法**
+
+call有些类似Javascript中的call函数， 不同的是它可以接受一个返回promise的函数，使用生成器的方式来把异步变同步。
+
+**put方法**
+
+put就是redux的dispatch，用来触发reducer更新store
+
+**take方法 **
+
+筛选action
+
 注意：
 
 * dispatch发出的action要保持一致
