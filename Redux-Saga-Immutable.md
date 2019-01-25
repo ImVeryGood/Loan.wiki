@@ -9,13 +9,12 @@ Redux:
    ## 使用React-Redux来传递数据
 **使用步骤：**
 
-    1. 安装
+  1. 安装
 
-     `
        npm install --save react-redux
 
        同时也需要安装 redux 模块：
-       npm install --save redux`
+       npm install --save redux
 
  2. 分别创建 action,reducer,store包，
    结构如下：
