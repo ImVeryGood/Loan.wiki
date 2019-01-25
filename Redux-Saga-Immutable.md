@@ -330,3 +330,39 @@ reducer.js
        state.reducer.get(key)  
 
 更多关于Immutable.js [https://facebook.github.io/immutable-js/](https://facebook.github.io/immutable-js/)
+
+# redux-saga:
+  
+saga可以理解为一个用来处理复杂异步逻辑的模块，并由redux的action触发
+## 使用：
+**安装redux-saga**
+
+    npm install --save redux-saga
+
+ **给redux添加中间件**
+
+1.创建saga中间件
+
+    const sagaMiddleware = createSagaMiddleware();
+
+2.在createStore的时候引入已经创建好的saga
+
+     const store = createStore(
+        reducer,
+        applyMiddleware(sagaMiddleware)
+    )
+3. run saga 其中rootSaga 是自己定义的rootSaga.js来处理逻辑的js文件
+
+    sagaMiddleware.run(rootSaga);
+
+4.完整store配置代码：
+
+     import { applyMiddleware, createStore } from "redux";
+     import appReducer from "../reducer/AllReducer";
+     import createSagaMiddleware from "redux-saga";
+     import rootSaga from "../../saga/MSaga";
+
+     const sagaMiddleware = createSagaMiddleware();
+     const store = createStore(appReducer, applyMiddleware(sagaMiddleware));
+     sagaMiddleware.run(rootSaga);
+     export default store;
