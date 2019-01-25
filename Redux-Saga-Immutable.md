@@ -353,7 +353,7 @@ saga可以理解为一个用来处理复杂异步逻辑的模块，并由redux�
     )
 3. run saga 其中rootSaga 是自己定义的rootSaga.js来处理逻辑的js文件
 
-     sagaMiddleware.run(rootSaga);
+     `sagaMiddleware.run(rootSaga);`
 
 4.完整store配置代码：
 
@@ -366,3 +366,32 @@ saga可以理解为一个用来处理复杂异步逻辑的模块，并由redux�
      const store = createStore(appReducer, applyMiddleware(sagaMiddleware));
      sagaMiddleware.run(rootSaga);
      export default store;
+
+**Saga.js编写**
+
+下边是通过网络请求获取列表数据
+
+    `function* getList() {
+     yield take(GetBannerList_saga);
+       try {
+         const res = yield call(fetchSmart, Api.bannerUrl, {
+           method: "GET"
+         });
+         yield put({ type: GetBannerList, banner: res.result });
+       } catch (error) {
+         alert(error);
+       }
+     }`
+其中：
+
+       *yield take(GetBannerList_saga);
+        是获取action，也是对action的筛选，只有你所发出的action和take一样就会触发getList方法
+
+        *yield put({ type: GetBannerList, banner: res.result }); 
+         put方法是把所获取的数据put给reducer，参数type要和reducer的 
+         action type保持一致
+
+注意：
+
+* dispatch发出的action要保持一致
+* put数据时，type，要和reducer的action type保持一致，
