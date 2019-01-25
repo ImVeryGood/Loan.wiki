@@ -1,9 +1,11 @@
-                            #   Redux+Saga+Immutable
+                               Redux+Saga+Immutable
 主要是学习Redux+Saga+Immutable的结合使用
 ## Redux
 redux简介：
 redux 是一个应用架构。其设计理念：所有的数据放在 store 里管理，一个组件改变了store中的内容，其他组件就会感知到store的这个变化，从而直接从store中获取数据来进行更新。
 Redux:
+
+[http://cn.redux.js.org/](redux 中文文档)
    ## 使用React-Redux来传递数据
 **使用步骤：**
     1. 安装
@@ -449,3 +451,5 @@ put就是redux的dispatch，用来触发reducer更新store
     }
 
 3.最后把合并的rootSaga在store中配置即可
+
+redux-saga文档：[https://redux-saga-in-chinese.js.org/](redux-saga 中文文档)
