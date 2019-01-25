@@ -353,7 +353,7 @@ saga可以理解为一个用来处理复杂异步逻辑的模块，并由redux�
     )
 3. run saga 其中rootSaga 是自己定义的rootSaga.js来处理逻辑的js文件
 
-    sagaMiddleware.run(rootSaga);
+     sagaMiddleware.run(rootSaga);
 
 4.完整store配置代码：
 
