@@ -39,7 +39,7 @@ react最重要的步骤，创建虚拟dom，进行diff算法，更新dom树都�
 
 **6、componentWillReceiveProps(nextProps)** 
 
-组件初始化时不调用，组件接受新的props时调用。 
+组件初始化时不调用，组件初始化时不调用，当props(属性)发生改变或者接受到新的props时，该函数被调用，并接受一个输入参数，类型为Object ,如果在该函数当中对状态机变量进行了修改，RN不会立即渲染页面，而是会等待该方法执行完毕后一起渲染 
 
 **7、shouldComponentUpdate(nextProps, nextState) **
 
