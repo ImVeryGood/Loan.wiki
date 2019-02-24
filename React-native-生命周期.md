@@ -107,15 +107,21 @@ class A extends React.Component {
 
   // 组件即将销毁
   // 可以在此处移除订阅，定时器等等
+
   componentWillUnmount() {}
+
   // 组件销毁后调用
   componentDidUnMount() {}
+
   // 组件更新后调用
   componentDidUpdate() {}
+
   // 渲染组件函数
   render() {}
   // 以下函数不建议使用
   UNSAFE_componentWillMount() {}
+
   UNSAFE_componentWillUpdate(nextProps, nextState) {}
+
   UNSAFE_componentWillReceiveProps(nextProps) {}
 }
