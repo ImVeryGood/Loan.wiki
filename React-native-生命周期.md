@@ -80,18 +80,31 @@ react最重要的步骤，创建虚拟dom，进行diff算法，更新dom树都�
 推荐使用：
 
 class A extends React.Component {
+
   // 用于初始化 state
+
   constructor() {}
+
   // 用于替换 `componentWillReceiveProps` ，该函数会在初始化和 `update` 时被调用
+
   // 因为该函数是静态函数，所以取不到 `this`
+
   static getDerivedStateFromProps(nextProps, prevState) {}
+
   // 判断是否需要更新组件，多用于组件性能优化
+
   shouldComponentUpdate(nextProps, nextState) {}
+
   // 组件挂载后调用
+
   // 可以在该函数中进行请求或者订阅
+
   componentDidMount() {}
+
   // 用于获得最新的 DOM 数据
+
   getSnapshotBeforeUpdate() {}
+
   // 组件即将销毁
   // 可以在此处移除订阅，定时器等等
   componentWillUnmount() {}
