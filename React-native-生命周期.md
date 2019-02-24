@@ -111,14 +111,19 @@ class A extends React.Component {
   componentWillUnmount() {}
 
   // 组件销毁后调用
+
   componentDidUnMount() {}
 
   // 组件更新后调用
+
   componentDidUpdate() {}
 
   // 渲染组件函数
+
   render() {}
+
   // 以下函数不建议使用
+
   UNSAFE_componentWillMount() {}
 
   UNSAFE_componentWillUpdate(nextProps, nextState) {}
