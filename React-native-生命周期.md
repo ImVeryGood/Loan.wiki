@@ -73,9 +73,10 @@ react最重要的步骤，创建虚拟dom，进行diff算法，更新dom树都�
 
 在下列三种情况下，会调用getDerivedStateFromProps方法：
 
-组件实例化。
-组件的props发生变化。
-父组件重新渲染。
+1. 组件实例化。
+1. 组件的props发生变化。
+1. 父组件重新渲染。
+
 this.setState()不会触发getDerivedStateFromProps()，但是this.forceUpdate()会。
 
 
