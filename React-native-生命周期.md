@@ -82,8 +82,10 @@ this.setState()不会触发getDerivedStateFromProps()，但是this.forceUpdate()
 
 **•getSnapshotBeforeUpdate** 
 
-用于替换 componentWillUpdate， 该函数会在update后 DOM 更新前被调用，用于读取最新的 DOM 数据，返回值将作为 componentDidUpdate 的第三个参数 
+ 该函数会在update后 DOM 更新前被调用，用于读取最新的 DOM 数据，返回值将作为 componentDidUpdate 的第三个参数 
 
+官网部分代码示例 
+![snaps.png](https://upload-images.jianshu.io/upload_images/7156278-2525fc43866b6363.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 **注：**
 即若只有state值变化时，整体必会调用的过程为
 
@@ -93,10 +95,7 @@ shouldComponentUpdate() -> render() -> getSnapshotBeforeUpdate() -> componentDid
 
 static getDerivedStateFromProps() -> shouldComponentUpdate() -> render() -> getSnapshotBeforeUpdate() -> componentDidUpdate()
 
-官网部分代码示例 
-![snaps.png](https://upload-images.jianshu.io/upload_images/7156278-2525fc43866b6363.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
-
-推荐使用：
+**推荐使用：**
 
 class A extends React.Component {
 
