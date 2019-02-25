@@ -98,7 +98,7 @@ shouldComponentUpdate() -> render() -> getSnapshotBeforeUpdate() -> componentDid
 
 static getDerivedStateFromProps() -> shouldComponentUpdate() -> render() -> getSnapshotBeforeUpdate() -> componentDidUpdate()
 
-更新组件（重新渲染界面）的方式有以下四种：
+**更新组件（重新渲染界面）的方式有以下四种：**
 
 * 首次渲染Initial Render，即首次加载组件
 
