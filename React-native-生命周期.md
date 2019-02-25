@@ -61,7 +61,7 @@ react最重要的步骤，创建虚拟dom，进行diff算法，更新dom树都�
 
 **11、componentWillUnmount()** 
 
-此方法在组件被卸载前调用，可以在这里执行一些清理工作，比如清楚组件中使用的定时器，清楚componentDidMount中手动创建的DOM元素等，以避免引起内存泄漏 
+此方法在组件被卸载前调用，可以在这里执行一些清理工作，比如清除组件中使用的定时器，清除componentDidMount中手动创建的DOM元素等，以避免引起内存泄漏 
 
 # React v16.4 的生命周期 
 ![v16.4生命周期.jpg](https://upload-images.jianshu.io/upload_images/7156278-19c3179aa1498b20.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
