@@ -69,7 +69,7 @@ react最重要的步骤，创建虚拟dom，进行diff算法，更新dom树都�
 
 **•static getDerivedStateFromProps **
 
-在组件创建时和更新时的render方法之前调用，它应该返回一个对象来更新状态，或者返回null来不更新任何内容。，用于替换componentWillMount，componentWillReceiveProps，componentWillUpdate。
+在组件创建时和更新时的render方法之前调用，它应该返回一个对象来更新状态，或者返回null来不更新任何内容。，用于替换componentWillReceiveProps。
 
 在下列三种情况下，会调用getDerivedStateFromProps方法：
 
