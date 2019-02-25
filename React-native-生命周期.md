@@ -9,7 +9,7 @@ React 生命周期分为三种状态
 
 5. 销毁
 
-![react生命周期.jpg](https://upload-images.jianshu.io/upload_images/7156278-d0be7ea8ef2186f6.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![)30E9XW7XQYV2$183F_GHE4.png](https://upload-images.jianshu.io/upload_images/15504434-1be7dcc242259f29.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 ![react.jpg](https://upload-images.jianshu.io/upload_images/15504434-a55c4bf1815f58a6.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
