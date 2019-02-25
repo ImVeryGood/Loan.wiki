@@ -71,9 +71,19 @@ react最重要的步骤，创建虚拟dom，进行diff算法，更新dom树都�
 
 在组件创建时和更新时的render方法之前调用，它应该返回一个对象来更新状态，或者返回null来不更新任何内容。，用于替换componentWillMount，componentWillReceiveProps，componentWillUpdate 
 
+
 **•getSnapshotBeforeUpdate** 
 
 用于替换 componentWillUpdate， 该函数会在update后 DOM 更新前被调用，用于读取最新的 DOM 数据，返回值将作为 componentDidUpdate 的第三个参数 
+
+**注：**
+即若只有state值变化时，整体必会调用的过程为
+
+shouldComponentUpdate() -> render() -> getSnapshotBeforeUpdate() -> componentDidUpdate()
+
+即若有prop值变化时，整体必会调用的过程为
+
+static getDerivedStateFromProps() -> shouldComponentUpdate() -> render() -> getSnapshotBeforeUpdate() -> componentDidUpdate()
 
 官网部分代码示例 
 ![snaps.png](https://upload-images.jianshu.io/upload_images/7156278-2525fc43866b6363.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
