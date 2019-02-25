@@ -12,21 +12,22 @@ React 生命周期分为三种状态
 ![react生命周期.jpg](https://upload-images.jianshu.io/upload_images/7156278-d0be7ea8ef2186f6.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 ![react.jpg](https://upload-images.jianshu.io/upload_images/15504434-a55c4bf1815f58a6.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
-**•初始化 **
 
-**1、getDefaultProps() **
+**•初始化** 
+
+**1、getDefaultProps()**
 
 设置默认的props，也可以用dufaultProps设置组件的默认属性. 
 
-**2、getInitialState() **
+**2、getInitialState()**
 
 在使用es6的class语法时是没有这个钩子函数的，可以直接在constructor中定义this.state。此时可以访问this.props 
 
-**3、componentWillMount() **
+**3、componentWillMount()**
 
 组件初始化时只调用，以后组件更新不调用，整个生命周期只调用一次，此时可以修改state。因为render前，所以setState不会重新渲染，推荐用constructor代替之 
 
-**4、 render(**) 
+**4、 render()**
 
 react最重要的步骤，创建虚拟dom，进行diff算法，更新dom树都在此进行。此时就不能更改state了。 
 
