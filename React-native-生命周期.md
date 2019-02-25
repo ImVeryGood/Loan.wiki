@@ -48,7 +48,7 @@ react最重要的步骤，创建虚拟dom，进行diff算法，更新dom树都�
 
 **8、componentWillUpdata(nextProps, nextState)** 
 
-此方法在调用render方法前执行，在这边可执行一些组件更新发生前的工作，一般较少用。 
+此方法在调用render方法前执行，在这边可执行一些组件更新发生前的工作，一般较少用。 不能调用this.setState方法，否则将导致无限循环调用
 
 **9、render()** 
 
@@ -56,7 +56,7 @@ react最重要的步骤，创建虚拟dom，进行diff算法，更新dom树都�
 
 **10、componentDidUpdate()** 
 
-此方法在组件更新后被调用，可以操作组件更新的DOM，prevProps和prevState这两个参数指的是组件更新前的props和state 
+此方法在组件更新后被调用，可以操作组件更新的DOM，prevProps和prevState这两个参数指的是组件更新前的props和state ，不能调用this.setState方法，否则将导致无限循环调用
 
 •卸载 
 
@@ -87,7 +87,9 @@ this.setState()不会触发getDerivedStateFromProps()，但是this.forceUpdate()
 
 官网部分代码示例 
 ![snaps.png](https://upload-images.jianshu.io/upload_images/7156278-2525fc43866b6363.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 **注：**
+
 即若只有state值变化时，整体必会调用的过程为
 
 shouldComponentUpdate() -> render() -> getSnapshotBeforeUpdate() -> componentDidUpdate()
@@ -95,6 +97,16 @@ shouldComponentUpdate() -> render() -> getSnapshotBeforeUpdate() -> componentDid
 即若有prop值变化时，整体必会调用的过程为
 
 static getDerivedStateFromProps() -> shouldComponentUpdate() -> render() -> getSnapshotBeforeUpdate() -> componentDidUpdate()
+
+更新组件（重新渲染界面）的方式有以下四种：
+
+* 首次渲染Initial Render，即首次加载组件
+
+* 调用this.setState，状态发生改变（并不是一次setState会触发一次render，React可能会合并操作，再一次性进行render）
+
+* 父组件发生更新（一般就是props发生改变，但是就算props没有改变或者父子组件之间没有数据交换也会触发render）
+
+* 调用this.forceUpdate，强制更新
 
 **推荐使用：**
 
