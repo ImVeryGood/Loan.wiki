@@ -74,11 +74,12 @@ react最重要的步骤，创建虚拟dom，进行diff算法，更新dom树都�
 
 在下列三种情况下，会调用getDerivedStateFromProps方法：
 
-1. 组件实例化。
+ 1. 组件实例化。
 1. 组件的props发生变化。
 1. 父组件重新渲染。
+1. this.setState()。
 
-this.setState()不会触发getDerivedStateFromProps()，但是this.forceUpdate()会。
+
 
 
 **•getSnapshotBeforeUpdate** 
@@ -88,15 +89,6 @@ this.setState()不会触发getDerivedStateFromProps()，但是this.forceUpdate()
 官网部分代码示例 
 ![snaps.png](https://upload-images.jianshu.io/upload_images/7156278-2525fc43866b6363.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-**注：**
-
-即若只有state值变化时，整体必会调用的过程为
-
-shouldComponentUpdate() -> render() -> getSnapshotBeforeUpdate() -> componentDidUpdate()
-
-即若有prop值变化时，整体必会调用的过程为
-
-static getDerivedStateFromProps() -> shouldComponentUpdate() -> render() -> getSnapshotBeforeUpdate() -> componentDidUpdate()
 
 **更新组件（重新渲染界面）的方式有以下四种：**
 
