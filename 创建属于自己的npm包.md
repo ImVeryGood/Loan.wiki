@@ -24,10 +24,12 @@
 
 5.发布
 
- **首次发布 **
+ **首次发布：**
+
       npm publish
     
  **更新发布：**
+
       npm version <update_type>
       npm publish
 
@@ -41,3 +43,6 @@ android配置：
 
      include ':react-native-react-native-custom-toast'
      project(':react-native-react-native-custom-toast').projectDir = new File(rootProject.projectDir, '../node_modules/react-native-react-native-custom-toast/android')
+
+在build.gradle 中
+      implementation project(':react-native-react-native-custom-toast')
