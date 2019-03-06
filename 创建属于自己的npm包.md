@@ -19,7 +19,7 @@
 
 2.登录
 
-  npm login
+   npm login
 
 利用以下两种方式来确认你是否创建/登陆成功npm
 
