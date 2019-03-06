@@ -34,9 +34,11 @@
       npm publish
 
 6.使用
+
     npm install 库名 --save
 
-android配置：
+## android配置：
+
 在settings.gradle 中
 
 如库名为：react-native-react-native-custom-toast
@@ -45,4 +47,5 @@ android配置：
      project(':react-native-react-native-custom-toast').projectDir = new File(rootProject.projectDir, '../node_modules/react-native-react-native-custom-toast/android')
 
 在build.gradle 中
+
       implementation project(':react-native-react-native-custom-toast')
