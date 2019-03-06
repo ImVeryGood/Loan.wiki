@@ -51,3 +51,12 @@
       implementation project(':react-native-react-native-custom-toast')
 
 在 MainApplication 的getPackage方法中添加RNReactNativeCustomToastPackage()
+代码如下：
+         @Override
+        protected List<ReactPackage> getPackages() {
+            return Arrays.<ReactPackage>asList(
+                    new MainReactPackage(),
+                    new RNReactNativeCustomToastPackage()
+
+            );
+        }
