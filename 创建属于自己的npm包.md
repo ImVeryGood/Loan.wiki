@@ -10,11 +10,34 @@
 
 3.编写原生代码
 
-4.发布
 
-    首次发布 
+4.注册/登录 npm
+1.注册
+    npm adduser
+2.登录
+  npm login
+
+利用以下两种方式来确认你是否创建/登陆成功npm
+
+命令 npm whoami确认本地是否成功登陆认证成功
+在线打开[npm 官网](https://www.npmjs.com/settings/react-native-custom-toast/teams/team/developers/access)  查看是否创建账户成功
+
+5.发布
+
+ **首次发布 **
       npm publish
     
-    更新发布：
+ **更新发布：**
       npm version <update_type>
       npm publish
+
+6.使用
+    npm install 库名 --save
+
+android配置：
+在settings.gradle 中
+
+如库名为：react-native-react-native-custom-toast
+
+     include ':react-native-react-native-custom-toast'
+     project(':react-native-react-native-custom-toast').projectDir = new File(rootProject.projectDir, '../node_modules/react-native-react-native-custom-toast/android')
