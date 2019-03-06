@@ -49,3 +49,5 @@
 在build.gradle 中
 
       implementation project(':react-native-react-native-custom-toast')
+
+在 MainApplication 的getPackage方法中添加RNReactNativeCustomToastPackage()
