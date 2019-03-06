@@ -13,18 +13,19 @@
 
 4.注册/登录 npm
 
-1.注册
+  1.注册
 
-    npm adduser
+      npm adduser
 
-2.登录
+  2.登录
 
-   npm login
+     npm login
 
 利用以下两种方式来确认你是否创建/登陆成功npm
 
-命令 npm whoami确认本地是否成功登陆认证成功
-在线打开[npm 官网](https://www.npmjs.com/settings/react-native-custom-toast/teams/team/developers/access)  查看是否创建账户成功
+1. 命令 npm whoami确认本地是否成功登陆认证成功.
+
+1. 在线打开[npm 官网](https://www.npmjs.com/settings/react-native-custom-toast/teams/team/developers/access)  查看是否创建账户成功.
 
 5.发布
 
