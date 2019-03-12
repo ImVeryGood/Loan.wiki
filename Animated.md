@@ -1,6 +1,21 @@
-                          ** Animated动画**
 
-# * Spring 
+                          #  Animated动画
+
+Animated使得我们可以非常容易地实现各种各样的动画和交互方式，并且具备极高的性能。Animated旨在以声明的形式来定义动画的输入与输出，通常只需要关注设置动画的开始和结束即可，在其中建立一个可配置的变化函数，然后使用start/stop方法来控制动画按顺序执行。 
+
+**基本使用：**
+
+**基本Animated动画的步骤**
+
+1. 使用Animated.Value设定一个或多个初始值，包括透明度、位置等。 
+1. 使用基本的Animated封装的组件，如Animated.View、Animated.Text、Animated.Image和Animated.ScrollView。 
+1. 将初始值绑定到动画目标属性上。 
+1. 通过Animated.timeing等方法设定动画参数。 
+1. 调用start控制动画的启动。
+
+
+## 动画类型：
+###  * Spring 
 
   Spring从名字中不难看出是弹性弹簧的意思，也就是我们可以使用Spring这个动画来实现一些弹性的动画效果
 
@@ -26,7 +41,7 @@
 ## 8.delay - 延迟
   动画延时执行
 
- # *decay
+ ###  *decay
 带有加速度值的动画，类似于正弦值
 
 ## 1.velocity-初始速度
@@ -35,7 +50,7 @@
 ## 2.deceleration-速度减小的比例
 加速度。默认为0.997
 
-# *timing
+### *timing
 带有时间的渐变动画
 
 ## 1. duration-设置动画持续的时间(单位为毫秒)
@@ -45,6 +60,9 @@
 
 ## 3. delay- 动画执行延迟时间(单位:毫秒)
 默认为0ms.
+
+# 组合动画：
+
 
 **代码示例：**
 
