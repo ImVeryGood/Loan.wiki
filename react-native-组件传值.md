@@ -167,13 +167,17 @@ this.props.receiveMoney(money);
 # 3.无关组件间传值
 
 * 使用通知
+
 * 发送通知
+
 `DeviceEventEmitter.emit('makeMoney',100);`
 
 * 添加监听者，定义执行方法
+
 `this.lister = DeviceEventEmitter.addListener('makeMoney',(money)=>{ this.setState({ money:money }); })`
 
 * 移除监听者
+
 `componentWillUnmount() { this.lister.remove(); }`
 
 通知使用代码
