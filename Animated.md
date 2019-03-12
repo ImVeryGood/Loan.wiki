@@ -131,6 +131,8 @@ Animated使得我们可以非常容易地实现各种各样的动画和交互方
 
 相关文档：[Easing](https://reactnative.cn/docs/easing/#docsNav)
 
+不同属性多对应的曲线以及效果图：[Easing曲线图](http://www.runoob.com/jqueryui/api-easings.html)
+
 **代码示例：**
 
     `
