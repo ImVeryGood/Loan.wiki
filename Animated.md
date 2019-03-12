@@ -163,5 +163,9 @@
     }
 
     const styles = StyleSheet.create({});
+
 `
+**效果图：**
+![animated图](https://github.com/ImVeryGood/MAnimated/blob/master/image/GIF.gif)
+
 demo地址：[AnimatedDemo](https://github.com/ImVeryGood/MAnimated)
