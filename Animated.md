@@ -13,9 +13,13 @@ Animated使得我们可以非常容易地实现各种各样的动画和交互方
 1. 通过Animated.timeing等方法设定动画参数。 
 1. 调用start控制动画的启动。
 
+**值类型**
+
+* Animated.Value()用于单个值
+* Animated.ValueXY()用于矢量值
 
 ## 动画类型：
-###  *1 Spring 
+###  *1.Spring 
 
   Spring从名字中不难看出是弹性弹簧的意思，也就是我们可以使用Spring这个动画来实现一些弹性的动画效果
 
@@ -78,8 +82,26 @@ Animated使得我们可以非常容易地实现各种各样的动画和交互方
 
 默认为0ms.
 
-# 组合动画：
+##  组合动画：
+有关属性：
 
+* parallel（同时执行）
+* sequence（顺序执行）
+* stagger（错峰，其实就是插入了delay的parrllel）
+* delay（延迟）
+
+      `Animated.sequence([]);`
+
+**相关补充：**
+
+**插值函数interpolate**
+
+在transform的使用示例中使用了interpolate插值函数。这个函数实现了数值大小、单位的映射转换，允许一个输入的区间范围映射到另外一个输入的区间范围。比如：将0-1数值转换为0deg-360deg角度，旋转View时：
+
+    this.state.rotateValue.interpolate({ // 旋转，使用插值函数做值映射
+            inputRange: [0, 1],
+            outputRange: ['0deg', '360deg']
+      })
 
 **代码示例：**
 
