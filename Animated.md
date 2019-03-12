@@ -128,8 +128,8 @@ Animated使得我们可以非常容易地实现各种各样的动画和交互方
 **Easing函数**
 
 上边配置中easing用来设置一个Easing函数类型，它的作用是来设置我们要动画改变的value要以什么状态来改变，是加速改变，还是减速改变，还是是弹性改变等等！ 
-我们还是来看一下源码，它都可以设置哪些状态！ 
-路径在`node_modules/react-native/Libraries/Animated/src/Easing.js
+
+相关文档：[Easing](https://reactnative.cn/docs/easing/#docsNav)
 
 **代码示例：**
 
