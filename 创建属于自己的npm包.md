@@ -44,6 +44,9 @@
 
 ## android配置：
 
+快捷自动配置：
+      react-native link 库名，以下配置会自动生成包括ios
+
 在settings.gradle 中
 
 如库名为：react-native-react-native-custom-toast
