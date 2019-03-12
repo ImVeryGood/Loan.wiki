@@ -96,6 +96,24 @@ Animated使得我们可以非常容易地实现各种各样的动画和交互方
 
       `Animated.sequence([]);`
 
+### 合成动画值
+我们可以使用加乘除以及取余等运算来把两个动画值合成为一个新的动画值。
+
+* Animated.add():将两个动画值相加计算，得出一个新的动画值。
+* Animated.divide():将两个动画值相除计算，得出一个新的动画值。
+* Animated.modulo()：将两个动画值做取模（取余数）计算，得出一个新的动画值。
+* Animated.multiply()；将两个动画值相乘计算，得出一个新的动画值。
+
+举个官网的例子，转换缩放比例（2X—>0.5X）：
+
+     const a = new Animated.Value(1);
+     const b = Animated.divide(1, a);
+
+     Animated.spring(a, {
+       toValue: 2,
+     }).start();
+
+
 **相关补充：**
 
 **插值函数interpolate**
