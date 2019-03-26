@@ -48,4 +48,4 @@
 
 从A跳转到B 并返回detail,显示
 
-![](C:\Users\Administrator\Desktop\refresh.gif)
+![](https://i.imgur.com/PGGG61S.gif)
