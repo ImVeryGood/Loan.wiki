@@ -45,3 +45,17 @@ Starting: Intent { cmp=com.firstrntest/.MainActivity }
 之后使用adb命令，映射端口号
 
       adb reverse tcp:9999 tcp:8081
+
+**Text 实现长按复制文本**
+
+官方文档推荐推荐设置` selectable={true}` 来开启可选。
+经过测试在华为手机上是无效的，最终解决，使用`TouchableWithoutFeedback`老包裹住Text
+
+例如：
+
+    <TouchableWithoutFeedback>
+              <Text
+                style={styles.text}
+                selectable={true}>
+                {item.get('content')}
+              </Text>
