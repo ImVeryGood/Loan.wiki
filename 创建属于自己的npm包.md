@@ -5,7 +5,8 @@
     npm install -g react-native-create-library
 
 2.创建组件库
-    react-native-create-library 组件库名
+
+    执行：`react-native-create-library 组件库名`
 执行完成之后会生成一个 组件库名的文件，打开里面会有android，ios 文件夹
 
 3.编写原生代码
@@ -42,14 +43,14 @@
 
     npm install 库名 --save
 
-## android配置：
-
 快捷自动配置：
 
 *       在terminal 中打开生成的库，执行 `yarn link` 注册。
 *       注册成功之后退回到项目主目录下，`执行 yarn link 名称（package.json 中的name）`。
 *       最好添加依赖执行：`react-native link 库名`。
-       
+
+## android配置：
+      
 **手动配置：**
 
 在settings.gradle 中
