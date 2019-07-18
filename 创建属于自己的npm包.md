@@ -45,7 +45,12 @@
 ## android配置：
 
 快捷自动配置：
-      react-native link 库名，以下配置会自动生成包括ios
+
+*       在terminal 中打开生成的库，执行 `yarn link` 注册。
+*       注册成功之后退回到项目主目录下，`执行 yarn link 名称（package.json 中的name）`。
+*       最好添加依赖执行：`react-native link 库名`。
+       
+**手动配置：**
 
 在settings.gradle 中
 
