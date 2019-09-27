@@ -1,4 +1,4 @@
-`/***
+  `/***
      * Base64编码处理
      * @param imgFile
      * @return
@@ -18,6 +18,4 @@
         //对字节数组Base64编码
         BASE64Encoder encoder = new BASE64Encoder();
         return "data:image/png;base64," + encoder.encode(data);//返回Base64编码过的字节数组字符串
-
-
     }`
