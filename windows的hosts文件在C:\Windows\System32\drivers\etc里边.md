@@ -1,0 +1,1 @@
+windows的hosts文件在C:\Windows\System32\drivers\etc里边
