@@ -18,6 +18,8 @@
 
 **3.android 端**
 
+  ** setting.gradle 更改 rootProject.name**
+
 ![](https://i.imgur.com/hBH1Qkg.png)
 打开后缀.iml
 ![](https://i.imgur.com/PyDdGIw.png)
