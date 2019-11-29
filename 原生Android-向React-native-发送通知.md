@@ -41,3 +41,7 @@
              EventEmitter.init(reactContext);
 
          }
+
+**使用：**
+
+      EventEmitter.sendEvent("updateChat", null);
