@@ -44,4 +44,15 @@
 
 **使用：**
 
+**1.在Android端发送**
+
       EventEmitter.sendEvent("updateChat", null);
+
+**2.在RN端接收：**
+
+      componentDidMount() {
+          this.subscription = DeviceEventEmitter.addListener('updateChat', () => {
+            //接收到操作
+          });
+    
+        }
