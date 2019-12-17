@@ -62,7 +62,6 @@
         bm.compress(Bitmap.CompressFormat.JPEG, 40, baos);
         byte[] b = baos.toByteArray();
         //对字节数组Base64编码
-        BASE64Encoder encoder = new BASE64Encoder();
         Log.d("d", "压缩后的大小=" + b.length);
-        return "data:img/jpg;base64," + encoder.encode(b);
+         return "data:image/jpeg;base64," + Base64.encodeToString(b, Base64.DEFAULT);
     }
